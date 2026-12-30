@@ -6,19 +6,28 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.3.0
+## New in 3.4.0
 
-The 3.2 and 3.3 changes arrive together. Watch, edit and share in a single workspace with a mini player, rounded panels and tooltips. Windows file choosers, installer, your browser and optional game notifications still open separately.
+### Turn a session into a highlight reel
 
-- **Edit clip → Find highlights** suggests up to five cuts using visual changes and peaks in recorded game audio. Turn on **Use mic peaks** to include microphone volume for one scan. No audio is sent to a server for analysis. The scanner samples up to four minutes of video across longer selections, using available audio to locate the action. It can miss moments. Review and rearrange cuts before **Save montage**.
-- **Compact HD** is an optional 1080p60 AV1 recording preset. Compare it with Balanced and Sharp on your own footage. **Fast** and **Compact** in the editor trade encoding effort or detail for speed or smaller files.
-- **Games & alerts → Excluded games** shows games removed from discovery. Add a game again to set its own capture rule. Automatic retries are limited to the same instance of the game.
-- **Update now** and **After game** make timing explicit for future updates. Close open panels before a queued restart.
+1. Open a saved session in Watch or Editor and select **Find highlights**.
+2. Choose **30 seconds**, **1 minute** or **3 minutes**. The session must be at least that long. GameCentral picks the moments from the full session, times cuts and fades to music and saves a separate 1080p60 MP4. Your original, trim and montage stay intact.
+3. Play the finished reel under **Library → Exports**. It stays local unless you share it.
+
+GameCentral chooses from six original instrumentals at three tempos. A 30-second reel uses one track, a minute uses two and three minutes uses all six. The local scan looks for visual changes and audio peaks. It samples up to four minutes of video across a long session and can miss moments. For more control, choose **Review suggestions** to pick and rearrange scenes from the current trim.
+
+The export has one soundtrack with music and enabled, clearly labeled game audio when available. Separate microphone, Discord and computer mix tracks stay out. **Use recorded microphone peaks to time cuts** is optional and uses volume only. Game sound can include voice chat. Always check the result before sharing.
+
+### Set recording audio once and make exceptions
+
+- Open **Recorder → Audio rules**. Check your default tracks, turn on **Use my default audio for newly detected games** and choose **Save rules**. This applies to future shortcut and automatic recordings. It does not enable game detection or auto-recording.
+- The switch starts off. With it off, unlisted games record just game audio, or silence when the default Game track is off.
+- For a different mix, add or select a game in Recorder and open **Audio rules**. Check **Override defaults for this game**, pick its tracks and save. Leave all four tracks off for a silent recording. Uncheck the override to use defaults again.
 
 ## While playing
 
 - **Ctrl+Alt+R** starts or stops recording. **Alt+Shift+F8** saves a highlight by default. Finished sessions and saved clips appear in Library while you play. Open a clip and press Play to watch it. During gaming the player opens paused and muted.
-- **Recorder → Games & alerts** lets you choose a shortcut, overlay notifications and optional game discovery. Exclusive fullscreen can hide notifications. Automatic capture of newly detected games is a separate choice. Only strong matches can start automatically. Mic, Discord and computer mix stay off for these games. Game audio can include voice chat.
+- **Recorder → Games & alerts** lets you choose a shortcut, overlay notifications and optional game discovery. Exclusive fullscreen can hide notifications. Automatic capture of newly detected games is a separate choice. Only strong matches can start automatically. Check **Audio rules** before enabling additional tracks. Game audio can include voice chat.
 - For a missed game, choose **Add game**. Listed games use your recording rules and audio choices. A manual stop pauses automatic capture until that game exits.
 - **Recorder → Replay & more** lets you keep full sessions or a rolling replay of 30, 60 or 120 seconds. Save highlights before stopping replay. Clips can start at a nearby keyframe. Temporary replay files use disk space. Use **Recover** to try to save a playable copy of an interrupted recording or failed replay. Empty files have no frames to recover.
 
@@ -28,6 +37,7 @@ The 3.2 and 3.3 changes arrive together. Watch, edit and share in a single works
 | --- | --- |
 | **Recorder** | Record a game window, save a highlight with a shortcut, and capture game, microphone and Discord audio on separate tracks. Check the selected inputs before playing. |
 | **Library → Play** | Watch in the app, jump five seconds, switch listening sources, loop a moment or go full screen. |
+| **Find highlights** | Pick a length for an automatic reel or choose **Review suggestions** to build your own montage. |
 | **Studio → Montage** | Cut out sections, join up to 24 parts, choose sound, add captions and fades or make a vertical video. Added clips start muted. The player monitors source trims. Review effects in the saved montage. |
 | **Edit clip** | Drag the gold handles to trim. Right-drag or Shift-drag the filmstrip to slide the video beneath the handles. Choose **M** to leave a track out or drag across a waveform to silence only that section. Save a draft and come back later. |
 | **Save clip** | Make a separate MP4 under **Library → Exports**. Included tracks are mixed together. The original keeps all its tracks. |
@@ -49,7 +59,7 @@ Use **Performance → Sessions** to review optional local reports. Enable report
 
 ## Share with your own YouTube account
 
-1. Select a finished clip and choose **Share**. Check audio before you proceed. Game only uses a labeled game track. Mix all can include private conversations.
+1. Select a finished clip and choose **Share**. Check audio before you proceed. Game only uses a labeled game track. For a finished reel, use **Mix all audio** to include its single soundtrack. On other videos this option can include private conversations.
 2. Choose **Prepare & open YouTube**. GameCentral saves a copy in **Videos → GameCentral Shares**. Sign in to YouTube in your browser. Drag the **Drag MP4** button onto the upload page, or paste the copied file path into its file picker.
 3. Set the audience and visibility in Studio. For link sharing, choose **Unlisted** there. Finish the upload, check visibility and paste your watch link into GameCentral to remember it. Anyone with the link can reshare it.
 4. To use your own Google desktop client for direct uploads instead, see **Library → Shared links → YouTube setup**.
