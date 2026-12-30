@@ -6,7 +6,19 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.8.0
+## New in 3.9.0
+
+GameCentral can pick a newly detected game and start recording without adding a profile first. Detection checks the game window and local installation files. This includes games that use a custom player like ARC Raiders.
+
+1. In **Recorder → Audio rules**, check your default tracks and save.
+2. Choose **Auto-record new games** or **Use my tracks for new games** in Recorder. Review the audio sources and confirm once. If the button already shows **New games: auto on**, setup is complete.
+3. Leave GameCentral open or in the tray and play with the game in front for a few seconds. Home and Recorder show the game. You can stop and resume from Home, Recorder or Library.
+
+Only strong matches start automatically. When several games are open, bring the one you want to the front. An active recording stays on its original game. A detected game appears as a temporary choice in Recorder, without enabling Game Booster actions. Saved game settings, exclusions and manual stops still apply. Some protected or unusual games may require manual selection or may block capture.
+
+If Discord is closed at automatic start, a notice explains that its track was skipped. The next session checks again. Computer mix is only used if selected. Get permission before recording conversations.
+
+## Smart Recap and editing
 
 ### Smart Recap makes a video after you play
 
