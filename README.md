@@ -6,7 +6,14 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.11.0
+## New in 4.0.0
+
+- Open **Library** for a list of recordings with a player on the right. Choose **All games** to search, with four results visible before scrolling. Switch to **Grid** for larger covers. Right-click a video to edit, favorite, share, archive or open its folder.
+- Choose the sun or moon for light or dark mode. Click the colored dot beside them to pick an accent, try eight presets or paste a six-digit hex code like `#205EF6`. Preview the color and select **Apply color**. The sidebar button switches between labels and icons.
+- **Recorder > Organize by game** is on by default. New recordings and highlights go into a game folder under the location you chose. Existing files stay in place and remain in Library. Edits stay with their source. Unrelated folders are skipped, so a new folder may get a number. Moving a standalone game can also start a new folder.
+- In **Studio**, right-click the timeline to mark a moment, split a shot or trim. Right-click an audio track to hear it solo, set export volume or mute a section. Solo affects preview only.
+
+## Diagnostics
 
 **Settings > Diagnostics** lets you review a small text report when something goes wrong. GameCentral keeps the five most recent automatic issue reports on your PC. Nothing is sent automatically.
 
@@ -18,7 +25,7 @@ Reports include timing in UTC, software versions, error categories and recent ev
 
 ## Covers and recording recovery
 
-**Covers during play.** Open Library or Studio after saving a highlight or stopping a session. A still cover loads as soon as the file is ready. Queued and Processing labels show progress. Older blank covers fill in one at a time as you browse. Motion previews wait until you are idle. Select Cinematic or Compact in **View** to see covers. Minimal skips this work.
+**Covers during play.** Open Library or Studio after saving a highlight or stopping a session. A still cover loads as soon as the file is ready. Queued and Processing labels show progress. Older blank covers fill in one at a time as you browse. Motion previews wait until you are idle. Select Cinematic or Compact in **Appearance** to see covers. Minimal skips this work.
 
 **Recording recovery.** Full sessions can ride out longer audio delays. If Windows disconnects an input, GameCentral can keep recording the other tracks and warn you that the lost track is silent. Check your device and start a new recording to bring it back.
 
@@ -57,7 +64,7 @@ Open the recording in Watch or Editor and choose **Find highlights**. Choose a l
 
 ### Make it yours
 
-Use **View** in the sidebar for five accent colors, Cinematic hover previews, a Compact list or Minimal mode without thumbnail processing. Hover previews wait while you play. The six main sections are Home, Library, Studio, Recorder, Game Booster and Settings. Performance and App review remain under Quick tools.
+Use **Appearance** in the sidebar for eight color presets, a custom hex color, Cinematic hover previews, a Compact list or Minimal mode without thumbnail processing. Hover previews wait while you play. The six main sections are Home, Library, Studio, Recorder, Game Booster and Settings. Performance and App review are at the bottom of the sidebar.
 
 ### Set recording audio once and make exceptions
 
