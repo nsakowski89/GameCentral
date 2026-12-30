@@ -6,7 +6,15 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.9.0
+## New in 3.10.0
+
+**Covers during play.** Open Library or Studio after saving a highlight or stopping a session. A still cover loads as soon as the file is ready. Queued and Processing labels show progress. Older blank covers fill in one at a time as you browse. Motion previews wait until you are idle. Select Cinematic or Compact in **View** to see covers. Minimal skips this work.
+
+**Recording recovery.** Full sessions can ride out longer audio delays. If Windows disconnects an input, GameCentral can keep recording the other tracks and warn you that the lost track is silent. Check your device and start a new recording to bring it back.
+
+After a recoverable interruption, return to the same game within a minute. GameCentral can try twice to start a new part with the original sources. You may see a gap between parts. Choose **Cancel retry** to stay stopped. A manual stop, an app update, low disk space or closing the game ends the recording. This retry is for full sessions only. A small local log keeps stop times, reasons, durations and whether a retry was queued.
+
+## Automatic game selection
 
 GameCentral can pick a newly detected game and start recording without adding a profile first. Detection checks the game window and local installation files. This includes games that use a custom player like ARC Raiders.
 
