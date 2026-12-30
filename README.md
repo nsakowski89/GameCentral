@@ -6,17 +6,28 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.4.0
+## New in 3.8.0
 
-### Turn a session into a highlight reel
+### Smart Recap makes a video after you play
 
-1. Open a saved session in Watch or Editor and select **Find highlights**.
-2. Choose **30 seconds**, **1 minute** or **3 minutes**. The session must be at least that long. GameCentral picks the moments from the full session, times cuts and fades to music and saves a separate 1080p60 MP4. Your original, trim and montage stay intact.
-3. Play the finished reel under **Library → Exports**. It stays local unless you share it.
+1. Open **Smart Recap** in the sidebar. Set **After recording** to **30 seconds**, **1 minute** or **3 minutes**. Choose a soundtrack and wide or vertical video. Select **Save settings**.
+2. Record a full session at least that long. Stop recording whenever you like. The original appears in Library immediately. Leave GameCentral open or in the tray so it can make the recap after the game closes.
+3. Open the recap button to **Watch**, **Regenerate** or **Share to YouTube**. Each version is a separate MP4 under **Library → Exports**. A recap never uploads on its own.
 
-GameCentral chooses from six original instrumentals at three tempos. A 30-second reel uses one track, a minute uses two and three minutes uses all six. The local scan looks for visual changes and audio peaks. It samples up to four minutes of video across a long session and can miss moments. For more control, choose **Review suggestions** to pick and rearrange scenes from the current trim.
+Automatic recaps and microphone analysis start off. The queue is local and survives a restart. Processing yields to detected games and capture. A canceled render starts over when idle. Saving recap settings clears the pending queue. Saved videos stay intact. If the queue pauses, check the source, free space and media tools and use **Retry**. Replay-only mode is for manual highlights.
 
-The export has one soundtrack with music and enabled, clearly labeled game audio when available. Separate microphone, Discord and computer mix tracks stay out. **Use recorded microphone peaks to time cuts** is optional and uses volume only. Game sound can include voice chat. Always check the result before sharing.
+### Make a reel from an existing video
+
+Open the recording in Watch or Editor and choose **Find highlights**. Choose a length to process the full session. For manual edits, **Review suggestions** works on the trim. Your recording and drafts stay intact.
+
+- **Moments** use motion, quick visual changes and game-sound peaks. Repetitive and static footage gets less weight. Optional microphone volume peaks can help time cuts. The local scan samples up to four minutes of pictures across longer footage. It can miss action or include menus. It cannot identify specific game events or interpret speech.
+- **Sound** uses 36 original instrumental cues. Choose automatic selection or a cinematic, electronic, rock, chill or intense style. Music dips under loud game sound. You can also use a local soundtrack up to 256 MB that you have permission to share. Imported music can be looped or trimmed. Its beat is not inferred.
+- **Picture** includes an optional animated title, action slow motion where there is enough footage and 9:16 motion-guided cropping. Export is 1920×1080 or 1080×1920 at 60 fps. **Compare** shows matching original and finished frames side by side. **Regenerate** saves a new cut and keeps the old one.
+- **Sharing** suggests an editable title and description for recognized reels. The single reel soundtrack includes music and enabled, labeled game audio. Separate microphone, Discord and computer mix tracks stay out. Game audio can still include voice chat. Review before sharing.
+
+### Make it yours
+
+Use **View** in the sidebar for five accent colors, Cinematic hover previews, a Compact list or Minimal mode without thumbnail processing. Hover previews wait while you play. The six main sections are Home, Library, Studio, Recorder, Game Booster and Settings. Performance and App review remain under Quick tools.
 
 ### Set recording audio once and make exceptions
 
@@ -49,6 +60,8 @@ Record voices separately if you want to remove them later. A single computer mix
 
 Choose a game and run **Smart scan**. Review measured CPU and memory use. Balanced prioritizes recurring load. Performance includes lighter loads under pressure. Custom lets you select your own rules. Use **Preview and save** to approve your own plan. Enable automatic detection for future launches or choose **Boost now** for an open game. Protected apps stay view-only. GameCentral can minimize supported windows or request a graceful close and reopen eligible apps after play. Save work first. Reopening an app cannot restore every document or session. CPU and RAM figures describe current use. Actual performance depends on your PC, game and settings.
 
+Under **Recorder → Replay & more** you can turn on adaptive recording and optional local reports. When GPU pressure persists, GameCentral slows optional previews and monitoring. With both options enabled, two recent pressured sessions and a fresh load check can influence the next recording preset. This leaves an active encoder running. Open **Game Booster → Sessions** to compare readings, see recurring background CPU use and check game timing and capture gaps. A gap at capture is a timing signal, not proof of a stutter in the saved file. Results can vary with the game scene and other applications.
+
 Use **Performance → Sessions** to review optional local reports. Enable reports in **Recorder → Replay & more**. Game FPS needs supported frame timing data. For a more controlled recording comparison use **Recorder → Benchmark**.
 
 ## First installation
@@ -59,7 +72,7 @@ Use **Performance → Sessions** to review optional local reports. Enable report
 
 ## Share with your own YouTube account
 
-1. Select a finished clip and choose **Share**. Check audio before you proceed. Game only uses a labeled game track. For a finished reel, use **Mix all audio** to include its single soundtrack. On other videos this option can include private conversations.
+1. Select a finished clip and choose **Share**. Check audio before you proceed. Game only uses a labeled game track. For a recognized reel, **Reel soundtrack** preserves its mix automatically. For older, unrecognized exports, **Mix all audio** can include private conversations.
 2. Choose **Prepare & open YouTube**. GameCentral saves a copy in **Videos → GameCentral Shares**. Sign in to YouTube in your browser. Drag the **Drag MP4** button onto the upload page, or paste the copied file path into its file picker.
 3. Set the audience and visibility in Studio. For link sharing, choose **Unlisted** there. Finish the upload, check visibility and paste your watch link into GameCentral to remember it. Anyone with the link can reshare it.
 4. To use your own Google desktop client for direct uploads instead, see **Library → Shared links → YouTube setup**.
