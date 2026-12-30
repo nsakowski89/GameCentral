@@ -6,7 +6,17 @@ Record a game, find the moment you want, and cut a clip without leaving the app.
 
 **Already installed?** Open **Settings → Check for updates → Update and restart**. GameCentral verifies the download against GitHub’s release digest. Versions through 2.7.1 may require you to finish gaming for this upgrade. Starting with 3.1.1, choose to update while the game stays open or wait until after play. Updating immediately finishes your current recording and restarts GameCentral. Save any replay you want to keep first. Windows Installer can take focus. Resume recording with the shortcut after restart.
 
-## New in 3.10.0
+## New in 3.11.0
+
+**Settings > Diagnostics** lets you review a small text report when something goes wrong. GameCentral keeps the five most recent automatic issue reports on your PC. Nothing is sent automatically.
+
+1. Select **Latest issue** to review a detected problem, or **Current report** when you noticed something the app missed. Refresh after a recording retry to see what happened next.
+2. Select **Save .txt** and choose a new file name. You can also use **Open folder** to find earlier reports. Review the text before sharing.
+3. Attach the file to your support conversation and describe what you expected to happen.
+
+Reports include timing in UTC, software versions, error categories and recent events. When available, they include recording progress, audio track types, free space and recent performance readings. They leave out media, file paths, names of games and accounts, and raw error messages. If a previous recording has no clean close, the next launch can flag a possible interruption. Some failures prevent writing a report.
+
+## Covers and recording recovery
 
 **Covers during play.** Open Library or Studio after saving a highlight or stopping a session. A still cover loads as soon as the file is ready. Queued and Processing labels show progress. Older blank covers fill in one at a time as you browse. Motion previews wait until you are idle. Select Cinematic or Compact in **View** to see covers. Minimal skips this work.
 
